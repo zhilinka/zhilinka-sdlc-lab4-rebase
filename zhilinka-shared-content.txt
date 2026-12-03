@@ -3,3 +3,4 @@ MAIN: independent change made directly on main
 FEATURE: updated line in lab4/zhilinka-feature-update branch
 FEATURE: second improvement in feature branch
 Line three: common ending of the file
+FEATURE: second improvement in feature branch
