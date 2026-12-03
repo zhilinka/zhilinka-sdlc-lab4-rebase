@@ -1,3 +1,5 @@
 Shared content for rebase practice by zhilinka
 MAIN: independent change made directly on main
+FEATURE: updated line in lab4/zhilinka-feature-update branch
+FEATURE: second improvement in feature branch
 Line three: common ending of the file
