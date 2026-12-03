@@ -1,0 +1,3 @@
+Shared content for rebase practice by zhilinka
+Line two: base text for parallel changes
+Line three: common ending of the file
